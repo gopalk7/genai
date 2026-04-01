@@ -1,0 +1,2 @@
+# genai
+my genai pocs
